@@ -42,6 +42,7 @@ Then follow `08_45_MINUTE_RUNBOOK.md`.
 - `07_VALIDATION_SCORECARD.md` — final quality gate
 - `08_45_MINUTE_RUNBOOK.md` — timed execution sequence
 - `09_FINAL_BRIEF_TEMPLATE.md` — 90-second and five-minute outputs
+- `10_RUN_THE_ANALYSIS.md` — exact setup steps and copyable AI launch prompt
 - `scripts/profile_csv.py` — local CSV profiler using only Python’s standard library
 
 ## Core rule
