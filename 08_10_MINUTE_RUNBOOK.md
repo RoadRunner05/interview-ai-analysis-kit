@@ -24,6 +24,8 @@ python3 scripts/prepare_case.py case
 
 Read `case/CASE_INVENTORY.md`.
 
+Do **not** assume an Excel workbook contains financial data. First identify what each sheet, row and column represents; whether values are inputs, outputs or labels; the unit, key and time period; and whether formulas or hidden sheets matter.
+
 Collection limit:
 
 - supplied files first;

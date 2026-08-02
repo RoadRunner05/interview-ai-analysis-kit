@@ -15,7 +15,7 @@ python3 scripts/prepare_case.py case
 cp 04_BLANK_WORKSPACE.md WORKING_NOTES.md
 ```
 
-`prepare_case.py` creates `case/CASE_INVENTORY.md` with file inventory, CSV row/column counts, missing values, unique counts and duplicate-row checks.
+`prepare_case.py` creates `case/CASE_INVENTORY.md` with file inventory, CSV row/column and missing/duplicate checks, plus Excel sheet names, visibility, used ranges and formula counts. It does not assume the spreadsheet contains financial data.
 
 ## 2. Give the AI tool this short prompt
 
@@ -32,7 +32,7 @@ Read:
 
 Write the result into WORKING_NOTES.md. Work in this order:
 
-1. State the decision, output, cut-off and assumptions in five lines or fewer.
+1. State the decision, output, cut-off and assumptions in five lines or fewer. Do not assume any spreadsheet is financial: first identify the workbook’s actual subject, sheets, headers, units, keys, periods, formulas and hidden tabs.
 2. Build a mini evidence ledger containing only the five most decision-relevant facts, each with exact file/row/section references.
 3. Select no more than three essential calculations. Write and run transparent Python or formulas; save the output. Check rows, missingness, periods and units first.
 4. Give one benign explanation, one adverse explanation, one data-quality/comparability issue, one decisive missing item and one falsifier.

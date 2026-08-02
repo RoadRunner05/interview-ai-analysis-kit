@@ -32,7 +32,7 @@ Open `10_RUN_THE_ANALYSIS.md` and give its short launch prompt to the permitted 
 - `08_10_MINUTE_RUNBOOK.md` — strict onsite sequence
 - `09_FINAL_BRIEF_TEMPLATE.md` — concise delivery structure
 - `10_RUN_THE_ANALYSIS.md` — exact commands and AI launch prompt
-- `scripts/prepare_case.py` — one-command inventory and CSV QA
+- `scripts/prepare_case.py` — one-command inventory plus CSV and Excel workbook QA
 - `scripts/profile_csv.py` — deeper single-CSV profile
 
 ## Core rule
