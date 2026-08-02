@@ -1,52 +1,42 @@
 # Interview AI Analysis Kit
 
-A compact, tool-agnostic workspace for timed AI-assisted data collection and analysis.
+A compact, tool-agnostic workspace for completing AI-assisted collection, analysis, checking and briefing in roughly **10 minutes**.
 
 ## Before cloning
 
-Confirm that the assessment permits:
+Confirm that the assessment permits internet access, GitHub, personal reference files, AI tools, file uploads and code execution. Never upload restricted material to an unapproved system.
 
-- internet access and GitHub;
-- personal reference files;
-- an external AI tool;
-- uploading supplied data;
-- code execution and saving outputs.
-
-If any permission is unclear, ask once. Do not upload confidential or restricted material to an unapproved system.
-
-## Fast start
+## 10-minute fast start
 
 ```bash
 git clone https://github.com/RoadRunner05/interview-ai-analysis-kit.git
 cd interview-ai-analysis-kit
+mkdir -p case
+# Put supplied files inside case/, then run:
+python3 scripts/prepare_case.py case
 cp 04_BLANK_WORKSPACE.md WORKING_NOTES.md
 ```
 
-If a CSV is supplied:
-
-```bash
-python3 scripts/profile_csv.py path/to/file.csv
-```
-
-Then follow `08_45_MINUTE_RUNBOOK.md`.
+Open `10_RUN_THE_ANALYSIS.md` and give its short launch prompt to the permitted AI tool.
 
 ## Included files
 
-- `00_START_HERE.md` — assessment setup and first actions
-- `01_ANALYSIS_WORKFLOW.md` — complete decision-to-delivery method
+- `00_START_HERE.md` — assessment rules and setup
+- `01_ANALYSIS_WORKFLOW.md` — full reference workflow
 - `02_SOURCE_COLLECTION.md` — source hierarchy and evidence ledger
-- `03_PROMPT_LIBRARY.md` — bounded prompts for collection, extraction and challenge
-- `04_BLANK_WORKSPACE.md` — working document to copy for each case
-- `05_DATA_ANALYSIS_CHECKLIST.md` — deterministic analysis and QA
-- `06_ALTERNATIVE_DATA_CHECKLIST.md` — non-financial data bias and triangulation
+- `03_PROMPT_LIBRARY.md` — bounded prompts
+- `04_BLANK_WORKSPACE.md` — working document
+- `05_DATA_ANALYSIS_CHECKLIST.md` — deterministic QA
+- `06_ALTERNATIVE_DATA_CHECKLIST.md` — non-financial data bias checks
 - `07_VALIDATION_SCORECARD.md` — final quality gate
-- `08_45_MINUTE_RUNBOOK.md` — timed execution sequence
-- `09_FINAL_BRIEF_TEMPLATE.md` — 90-second and five-minute outputs
-- `10_RUN_THE_ANALYSIS.md` — exact setup steps and copyable AI launch prompt
-- `scripts/profile_csv.py` — local CSV profiler using only Python’s standard library
+- `08_10_MINUTE_RUNBOOK.md` — strict onsite sequence
+- `09_FINAL_BRIEF_TEMPLATE.md` — concise delivery structure
+- `10_RUN_THE_ANALYSIS.md` — exact commands and AI launch prompt
+- `scripts/prepare_case.py` — one-command inventory and CSV QA
+- `scripts/profile_csv.py` — deeper single-CSV profile
 
 ## Core rule
 
 Use AI for ambiguity and speed. Use code or formulas for exact calculations. Keep evidence traceable and the final judgment human-owned.
 
-`Decision → collect → structure → calculate → challenge → conclude`
+`Decision → collect → calculate → challenge → conclude`
